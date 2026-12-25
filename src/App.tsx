@@ -1,28 +1,20 @@
-import React from 'react'
-import Header from './components/Header'
-import Wallet from './components/Wallets'
-import Crud from './components/Crud'
+import { Box } from "@mui/material";
+import Navbar from "./components/dubai/Navbar";
+import HeroSection from "./components/dubai/HeroSection";
+import LatestProjects from "./components/dubai/LatestProjects";
+import BestApartment from "./components/dubai/BestApartment";
+import VideoBanner from "./components/dubai/VideoBanner";
+import QuoteSection from "./components/dubai/QuoteSection";
 
-import Collection from './components/Collection'
-import Trending from './components/Trending'
-
-
-import Footer from './components/Footer'
-
-const App = () => {
+export default function App() {
   return (
-    <div>
-      <Header />
-      <Wallet />
-      <Crud />
-      
-      <Collection />
-      <Trending />
-      
-      
-      <Footer />
-    </div>
-  )
+    <Box sx={{ minHeight: "100vh", bgcolor: "#272727" }}>
+      <Navbar />
+      <HeroSection />
+      <LatestProjects />
+      <BestApartment />
+      <VideoBanner />
+      <QuoteSection />
+    </Box>
+  );
 }
-
-export default App
