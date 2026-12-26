@@ -4,6 +4,8 @@ import { createBrowserRouter, RouterProvider } from 'react-router'
 import './index.css'
 import App from './App.tsx'
 import Blog from './components/Blog.tsx'
+import About from './components/About.tsx'
+import Contact from './components/Contact.tsx'
 
 let router = createBrowserRouter([
   {
@@ -13,6 +15,14 @@ let router = createBrowserRouter([
   {
     path: '/blog',
     element: <Blog />
+  },
+  {
+    path: '/about',
+    element: <About />
+  },
+  {
+    path: '/contact',
+    element: <Contact />
   }
 ])
 

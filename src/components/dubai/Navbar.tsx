@@ -1,5 +1,5 @@
 import { Box, Button, Typography } from "@mui/material";
-import { Link } from "react-router";
+import { Link, NavLink } from "react-router";
 
 export default function Navbar() {
   return (
@@ -76,70 +76,53 @@ export default function Navbar() {
               gap: { xs: "16px", md: "34px" },
             }}
           >
-            <Typography
-              component={Link}
+            <NavLink
+              style={({ isActive }) =>
+                isActive
+                  ? { color: "#fcd54c", textDecoration: "none", fontFamily: '"Montserrat", sans-serif', fontSize: "12px", fontWeight: 500, letterSpacing: "0.6px" }
+                  : { color: "#ffffff", textDecoration: "none", fontFamily: '"Montserrat", sans-serif', fontSize: "12px", fontWeight: 500, letterSpacing: "0.6px" }
+              }
               to={"/"}
-              sx={{
-                textDecoration: "none",
-                color: "#ffffff",
-                fontFamily: '"Montserrat", sans-serif',
-                fontSize: "12px",
-                fontWeight: 500,
-                letterSpacing: "0.6px",
-              }}
+              end
             >
               BUY
-            </Typography>
+            </NavLink>
 
-            <Typography
-              component={Link}
+            <NavLink
+              style={({ isActive }) =>
+                isActive
+                  ? { color: "#fcd54c", textDecoration: "none", fontFamily: '"Montserrat", sans-serif', fontSize: "12px", fontWeight: 500, letterSpacing: "0.6px" }
+                  : { color: "#ffffff", textDecoration: "none", fontFamily: '"Montserrat", sans-serif', fontSize: "12px", fontWeight: 500, letterSpacing: "0.6px" }
+              }
               to={"/blog"}
-              sx={{
-                textDecoration: "none",
-                color: "#ffffff",
-                fontFamily: '"Montserrat", sans-serif',
-                fontSize: "12px",
-                fontWeight: 500,
-                letterSpacing: "0.6px",
-              }}
             >
               BLOG
-            </Typography>
-
-            <Typography
-              sx={{
-                color: "#ffffff",
-                fontFamily: '"Montserrat", sans-serif',
-                fontSize: "12px",
-                fontWeight: 500,
-                letterSpacing: "0.6px",
-              }}
+            </NavLink>
+            <NavLink
+              style={({ isActive }) =>
+                isActive
+                  ? { color: "#fcd54c", textDecoration: "none", fontFamily: '"Montserrat", sans-serif', fontSize: "12px", fontWeight: 500, letterSpacing: "0.6px" }
+                  : { color: "#ffffff", textDecoration: "none", fontFamily: '"Montserrat", sans-serif', fontSize: "12px", fontWeight: 500, letterSpacing: "0.6px" }
+              }
+              to={"/about"}
             >
               ABOUT
-            </Typography>
+            </NavLink>
 
-            <Typography
-              sx={{
-                color: "#ffffff",
-                fontFamily: '"Montserrat", sans-serif',
-                fontSize: "12px",
-                fontWeight: 500,
-                letterSpacing: "0.6px",
-              }}
+            <NavLink
+              style={({ isActive }) =>
+                isActive
+                  ? { color: "#fcd54c", textDecoration: "none", fontFamily: '"Montserrat", sans-serif', fontSize: "12px", fontWeight: 500, letterSpacing: "0.6px" }
+                  : { color: "#ffffff", textDecoration: "none", fontFamily: '"Montserrat", sans-serif', fontSize: "12px", fontWeight: 500, letterSpacing: "0.6px" }
+              }
+              to={"/contact"}
             >
               CONTACT
-            </Typography>
+            </NavLink>
           </Box>
-        </Box>
+         </Box>
 
-        <Box
-          sx={{
-            display: "flex",
-            flexWrap: "wrap",
-            alignItems: "center",
-            gap: { xs: "16px", lg: "40px" },
-          }}
-        >
+        <Box sx={{display: "flex",flexWrap: "wrap",alignItems: "center",gap: { xs: "16px", lg: "40px" },}}>
           <Button
             sx={{
               bgcolor: "#fcd54c",
