@@ -58,7 +58,7 @@ export default function Footer() {
           <Box sx={{ display: "flex", justifyContent: "space-between", mt: "72px" }}>
             <Typography sx={{ fontSize: "14px" }}>© 2021 KFCKU. All rights reserved</Typography>
             <Typography sx={{ fontSize: "14px" }}>
-              Terms & Conditions  |  Privacy Policy  |  Sitemap  |  Disclaimer
+              Terms &    Conditions     Privacy Policy    Sitemap Disclaimer
             </Typography>
           </Box>
         </Box>
