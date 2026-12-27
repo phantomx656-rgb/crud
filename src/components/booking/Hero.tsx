@@ -11,16 +11,12 @@ export default function Hero() {
           sx={{
             width: "50%",
             bgcolor: "#f5fbf8",
-            pl: "25px",
-            pr: "30px",
-            pt: "85px",
+          
           }}
         >
           <Typography
             sx={{
               fontSize: "62px",
-              fontWeight: 600,
-              lineHeight: 1.25,
               color: "#000000",
               mb: "40px",
             }}
@@ -28,7 +24,7 @@ export default function Hero() {
             Find your perfect place to stay
           </Typography>
 
-          <Typography sx={{ fontSize: "19px", lineHeight: 1.6, color: "#555555", mb: "50px" }}>
+          <Typography sx={{ fontSize: "19px",color: "#555555", mb: "50px" }}>
             Lorem Ipsum is simply dummy text of the printing and typesetting industry.
           </Typography>
 
@@ -43,7 +39,7 @@ export default function Hero() {
                 alignItems: "center",
                 justifyContent: "center",
                 color: "#26ae6c",
-                boxShadow: "0 4px 14px rgba(0, 0, 0, 0.06)",
+                
               }}
             >
               <FaPlay size={16} style={{ marginLeft: "3px" }} />
@@ -54,7 +50,7 @@ export default function Hero() {
           </Box>
         </Box>
 
-        <Box sx={{ width: "50%", borderTopRightRadius: "40px", overflow: "hidden" }}>
+        <Box sx={{ width: "50%", borderTopRightRadius: "40px"}}>
           <img
             src={house}
             alt=""

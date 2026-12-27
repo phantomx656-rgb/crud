@@ -32,7 +32,7 @@ export default function Header() {
           fontSize: "13px",
           px: "20px",
           py: "8px",
-          "&:hover": { bgcolor: "#1f9a5e" },
+          
         }}
       >
         Login

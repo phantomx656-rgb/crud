@@ -11,18 +11,18 @@ export default function PopularHotels() {
       </Typography>
 
       <Typography
-        sx={{ fontSize: "15px", lineHeight: 1.8, color: "#555555", maxWidth: "400px", mb: "40px" }}
+        sx={{ fontSize: "15px",  color: "#555555", maxWidth: "400px", mb: "40px" }}
       >
         Lorem Ipsum is simply dummy text of the printing and typesetting industry.
       </Typography>
 
       <Box sx={{ display: "flex", gap: "22px" }}>
         
-        <Box sx={{ flex: 1, borderRadius: "14px", overflow: "hidden", bgcolor: "#f9f9f9" }}>
+        <Box sx={{ flex: 1, borderRadius: "14px", bgcolor: "#f9f9f9" }}>
           <img
             src={hotel1}
             alt=""
-            style={{ width: "100%", height: "300px", objectFit: "cover" }}
+            style={{ width: "100%", height: "300px" }}
           />
           <Typography sx={{ fontSize: "22px", fontWeight: 500, color: "#1e1e1e", p: "24px 16px" }}>
             Danubius Hotel Regents Park
@@ -30,7 +30,7 @@ export default function PopularHotels() {
         </Box>
 
        
-        <Box sx={{ flex: 1, borderRadius: "14px", overflow: "hidden", bgcolor: "#f9f9f9" }}>
+        <Box sx={{ flex: 1, borderRadius: "14px",bgcolor: "#f9f9f9" }}>
           <img
             src={hotel2}
             alt=""
