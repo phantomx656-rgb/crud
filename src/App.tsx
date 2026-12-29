@@ -1,22 +1,22 @@
-import { Box } from "@mui/material";
-import Header from "./components/kfc/Header";
-import Hero from "./components/kfc/Hero";
-import Orders from "./components/kfc/Orders";
-import Offers from "./components/kfc/Kombo";
-import MobileApp from "./components/kfc/Phones";
-import Stories from "./components/kfc/Text";
-import Footer from "./components/kfc/Footer";
+import { Box } from '@mui/material'
+import Hero from './components/Hero'
+import MenuStrip from './components/MenuStrip'
+import OffersSection from './components/OffersSection'
+import MobileAppBanner from './components/MobileAppBanner'
+import Testimonials from './components/Testimonials'
+import Footer from './components/Footer'
 
-export default function App() {
+const App = () => {
   return (
-    <Box sx={{ bgcolor: "#f23b2b", minHeight: "100vh" }}>
-      <Header />
+    <Box sx={{ bgcolor: '#fdf3ee', minHeight: '100vh' }}>
       <Hero />
-      <Orders />
-      <Offers />
-      <MobileApp />
-      <Stories />
+      <MenuStrip />
+      <OffersSection />
+      <MobileAppBanner />
+      <Testimonials />
       <Footer />
     </Box>
-  );
+  )
 }
+
+export default App
