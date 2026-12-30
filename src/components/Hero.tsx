@@ -2,7 +2,7 @@ import { Box, Typography } from '@mui/material'
 import { FaCalendarAlt, FaHotel, FaPlane } from 'react-icons/fa'
 import Navbar from './Navbar'
 
-import img from '../assets/bg.png'
+
 
 
 const Hero = () => {
