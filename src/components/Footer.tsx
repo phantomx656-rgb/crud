@@ -1,215 +1,190 @@
-import { Box, TextField, Typography } from '@mui/material'
+import { Box, Button, TextField, Typography } from '@mui/material'
 import {
-  FaFacebookSquare,
+  FaFacebookF,
   FaInstagram,
-  FaPhoneAlt,
+  FaLinkedinIn,
+  FaPinterestP,
   FaTwitter,
-  FaWhatsapp,
+  FaYoutube,
 } from 'react-icons/fa'
-import { FiSend } from 'react-icons/fi'
-
-import fil from '../assets/image 32 (2).png'
 
 const Footer = () => {
   return (
     <Box>
-      <Box sx={{ bgcolor: '#ee2225', py: 2.5, px: 3 }}>
+      <Box sx={{ bgcolor: '#ffffff', py: 6, px: 3 }}>
         <Box
           sx={{
-            maxWidth: 1180,
+            maxWidth: 1080,
             mx: 'auto',
             display: 'flex',
-            alignItems: 'center',
             justifyContent: 'space-between',
             flexWrap: 'wrap',
-            gap: 3,
+            gap: 5,
           }}
         >
-          <Typography
-            sx={{
-              fontSize: 32,
-              fontWeight: 900,
-              fontStyle: 'italic',
-              color: '#ffffff',
-            }}
-          >
-            KFC
-          </Typography>
+          {/* Column 1: Stay Connected */}
+          <Box sx={{ maxWidth: 220 }}>
+            <Typography sx={{ fontSize: 15, fontWeight: 700, mb: 2 }}>
+              Stay Connected
+            </Typography>
+            <Typography sx={{ fontSize: 12, color: '#555555', mb: 1 }}>
+              Address: Istanbul, Turkey
+            </Typography>
+            <Typography sx={{ fontSize: 12, color: '#555555', mb: 2.5 }}>
+              Phone: (+90) 985 98 75
+            </Typography>
+            <Typography sx={{ fontSize: 12, fontWeight: 600, mb: 1.5 }}>
+              Follow us on social media
+            </Typography>
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: 1.5,
+                color: '#333333',
+              }}
+            >
+              <FaTwitter size={16} />
+              <FaFacebookF size={16} />
+              <FaInstagram size={16} />
+              <FaLinkedinIn size={16} />
+              <FaPinterestP size={16} />
+              <FaYoutube size={16} />
+            </Box>
+          </Box>
 
-          <Box
-            sx={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: 1.2,
-              color: '#ffffff',
-            }}
-          >
-            <FaWhatsapp size={24} />
-            <Typography sx={{ fontWeight: 700, fontSize: 16 }}>
-              0823 -1267 - 7711
+          {/* Column 2: Travello */}
+          <Box>
+            <Typography sx={{ fontSize: 15, fontWeight: 700, mb: 2 }}>
+              Travello
+            </Typography>
+            <Typography sx={{ fontSize: 12, color: '#555555', mb: 1 }}>
+              About Us
+            </Typography>
+            <Typography sx={{ fontSize: 12, color: '#555555', mb: 1 }}>
+              Careers
+            </Typography>
+            <Typography sx={{ fontSize: 12, color: '#555555', mb: 1 }}>
+              Collaboration
+            </Typography>
+            <Typography sx={{ fontSize: 12, color: '#555555', mb: 1 }}>
+              Destinations
+            </Typography>
+            <Typography sx={{ fontSize: 12, color: '#555555' }}>
+              Policies
             </Typography>
           </Box>
 
-          <Box
-            sx={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: 1.2,
-              color: '#ffffff',
-            }}
-          >
-            <FaPhoneAlt size={20} />
-            <Typography sx={{ fontWeight: 700, fontSize: 16 }}>
-              (021) 889 - 0011
+          {/* Column 3: On Instagram */}
+          <Box sx={{ width: 192 }}>
+            <Typography sx={{ fontSize: 15, fontWeight: 700, mb: 2 }}>
+              On Instagram
             </Typography>
+            <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1.5 }}>
+              <img
+                src="/images/offer-miami.jpg"
+                alt="Instagram 1"
+                style={{
+                  width: '56px',
+                  height: '56px',
+                  borderRadius: '50%',
+                  objectFit: 'cover',
+                }}
+              />
+              <img
+                src="/images/offer-japan.jpg"
+                alt="Instagram 2"
+                style={{
+                  width: '56px',
+                  height: '56px',
+                  borderRadius: '50%',
+                  objectFit: 'cover',
+                }}
+              />
+              <img
+                src="/images/offer-dubai.jpg"
+                alt="Instagram 3"
+                style={{
+                  width: '56px',
+                  height: '56px',
+                  borderRadius: '50%',
+                  objectFit: 'cover',
+                }}
+              />
+              <img
+                src="/images/offer-tajmahal.jpg"
+                alt="Instagram 4"
+                style={{
+                  width: '56px',
+                  height: '56px',
+                  borderRadius: '50%',
+                  objectFit: 'cover',
+                }}
+              />
+              <img
+                src="/images/offer-newyork.jpg"
+                alt="Instagram 5"
+                style={{
+                  width: '56px',
+                  height: '56px',
+                  borderRadius: '50%',
+                  objectFit: 'cover',
+                }}
+              />
+              <img
+                src="/images/offer-greece.jpg"
+                alt="Instagram 6"
+                style={{
+                  width: '56px',
+                  height: '56px',
+                  borderRadius: '50%',
+                  objectFit: 'cover',
+                }}
+              />
+            </Box>
           </Box>
 
-          <Box
-            sx={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: 2.5,
-              color: '#ffffff',
-            }}
-          >
-            <FaFacebookSquare size={22} />
-            <FaTwitter size={22} />
-            <FaInstagram size={22} />
+          {/* Column 4: Newsletter */}
+          <Box sx={{ width: 240 }}>
+            <Typography sx={{ fontSize: 15, fontWeight: 700, mb: 2 }}>
+              Newsletter
+            </Typography>
+            <Typography sx={{ fontSize: 12, color: '#555555', mb: 1.5 }}>
+              Get Updated News And Offers!
+            </Typography>
+            <TextField
+              placeholder="Enter Your Email Address"
+              size="small"
+              fullWidth
+              sx={{
+                mb: 1.5,
+                '& .MuiOutlinedInput-root': {
+                  borderRadius: '24px',
+                  fontSize: 12,
+                },
+              }}
+            />
+            <Button
+              fullWidth
+              sx={{
+                bgcolor: '#2482ab',
+                color: '#ffffff',
+                borderRadius: '24px',
+                py: 1,
+                fontSize: 12,
+                textTransform: 'none',
+              }}
+            >
+              Get The Hottest Offers
+            </Button>
           </Box>
         </Box>
       </Box>
 
-      <Box
-        sx={{
-          bgcolor: '#222629',
-          color: '#ffffff',
-          pt: 6,
-          pb: 3,
-          px: 3,
-          position: 'relative',
-          overflow: 'hidden',
-        }}
-      >
-        <Box
-          sx={{
-            position: 'absolute',
-            right: 20,
-            bottom: 0,
-            zIndex: 0,
-          }}
-        >
-          <img
-            src={fil}
-            alt=""
-            style={{ width: '340px', height: 'auto' }}
-          />
-        </Box>
-
-        <Box sx={{ maxWidth: 1180, mx: 'auto', position: 'relative', zIndex: 1 }}>
-          <Box
-            sx={{
-              display: 'flex',
-              flexWrap: 'wrap',
-              gap: 10,
-              mb: 7,
-            }}
-          >
-            <Box>
-              <Typography sx={{ fontWeight: 600, fontSize: 16, mb: 2 }}>
-                Company
-              </Typography>
-              <Typography sx={{ color: '#b5b8bc', fontSize: 13, mb: 1.2 }}>
-                About us
-              </Typography>
-              <Typography sx={{ color: '#b5b8bc', fontSize: 13, mb: 1.2 }}>
-                Blog
-              </Typography>
-              <Typography sx={{ color: '#b5b8bc', fontSize: 13, mb: 1.2 }}>
-                Contact us
-              </Typography>
-              <Typography sx={{ color: '#b5b8bc', fontSize: 13, mb: 1.2 }}>
-                Pricing
-              </Typography>
-              <Typography sx={{ color: '#b5b8bc', fontSize: 13, mb: 1.2 }}>
-                Testimonials
-              </Typography>
-            </Box>
-
-            <Box>
-              <Typography sx={{ fontWeight: 600, fontSize: 16, mb: 2 }}>
-                Support
-              </Typography>
-              <Typography sx={{ color: '#b5b8bc', fontSize: 13, mb: 1.2 }}>
-                Help center
-              </Typography>
-              <Typography sx={{ color: '#b5b8bc', fontSize: 13, mb: 1.2 }}>
-                Terms of service
-              </Typography>
-              <Typography sx={{ color: '#b5b8bc', fontSize: 13, mb: 1.2 }}>
-                Legal
-              </Typography>
-              <Typography sx={{ color: '#b5b8bc', fontSize: 13, mb: 1.2 }}>
-                Privacy policy
-              </Typography>
-              <Typography sx={{ color: '#b5b8bc', fontSize: 13, mb: 1.2 }}>
-                Status
-              </Typography>
-            </Box>
-
-            <Box>
-              <Typography sx={{ fontWeight: 600, fontSize: 16, mb: 2 }}>
-                Stay up to date
-              </Typography>
-              <Box
-                sx={{
-                  position: 'relative',
-                  display: 'flex',
-                  alignItems: 'center',
-                  width: 250,
-                }}
-              >
-                <TextField
-                  placeholder="Your email address"
-                  size="small"
-                  fullWidth
-                  sx={{
-                    bgcolor: '#ffffff',
-                    borderRadius: '8px',
-                  }}
-                />
-                <Box
-                  sx={{
-                    position: 'absolute',
-                    right: 12,
-                    color: '#222629',
-                    display: 'flex',
-                    alignItems: 'center',
-                  }}
-                >
-                  <FiSend size={16} />
-                </Box>
-              </Box>
-            </Box>
-          </Box>
-
-          <Box
-            sx={{
-              display: 'flex',
-              justifyContent: 'space-between',
-              alignItems: 'center',
-              flexWrap: 'wrap',
-              gap: 2,
-            }}
-          >
-            <Typography sx={{ color: '#a0a4a8', fontSize: 12 }}>
-              © 2021 KFCKU. All rights reserved
-            </Typography>
-            <Typography sx={{ color: '#a0a4a8', fontSize: 12 }}>
-              Terms &amp; Conditions &nbsp;|&nbsp; Privacy Policy &nbsp;|&nbsp;
-              Sitemap &nbsp;|&nbsp; Disclaimer
-            </Typography>
-          </Box>
-        </Box>
+      <Box sx={{ bgcolor: '#1f2933', py: 2, textAlign: 'center' }}>
+        <Typography sx={{ color: '#e0e0e0', fontSize: 12 }}>
+          All Rights Reserved for Travello
+        </Typography>
       </Box>
     </Box>
   )

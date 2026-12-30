@@ -1,95 +1,202 @@
-import { Box, Button, Typography } from '@mui/material'
+import { Box, Typography } from '@mui/material'
+import { FaCalendarAlt, FaHotel, FaPlane } from 'react-icons/fa'
 import Navbar from './Navbar'
-import img from '../assets/Group 4 (1).png'
+
+import img from '../assets/bg.png'
+
 
 const Hero = () => {
   return (
-    <Box
-      sx={{
-        bgcolor: '#ef261d',
-        position: 'relative',
-        overflow: 'hidden',
-        pb: 10,
-      }}
-    >
-      <Navbar />
+    <Box sx={{ mb: 8 }}>
+      <Box
+        sx={{
+          backgroundImage:
+            "linear-gradient(rgba(0,0,0,0.22), rgba(0,0,0,0.22)), url('/images/hero-lake.jpg')",
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          minHeight: 540,
+          pb: 14,
+        }}
+      >
+        <Navbar />
+
+        <Typography
+          sx={{
+            fontFamily: "'Playfair Display', Georgia, serif",
+            fontSize: { xs: 38, md: 64 },
+            fontWeight: 700,
+            color: '#ffffff',
+            textAlign: 'center',
+            mt: 12,
+            px: 2,
+          }}
+        >
+          Explore, Dream, Travel
+        </Typography>
+      </Box>
 
       <Box
         sx={{
-          maxWidth: 1180,
+          maxWidth: 740,
           mx: 'auto',
-          px: 3,
-          pt: 3,
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          flexWrap: 'wrap',
-          gap: 4,
+          mt: -11,
+          px: 2,
           position: 'relative',
-          zIndex: 1,
+          zIndex: 2,
         }}
       >
-        <Box sx={{ maxWidth: 480 }}>
-          <Typography
+        <Box
+          sx={{
+            bgcolor: 'rgba(255,255,255,0.88)',
+            width: 'fit-content',
+            p: 1.5,
+            borderRadius: '20px 20px 0 0',
+            display: 'flex',
+            gap: 1,
+          }}
+        >
+          <Box
             sx={{
+              bgcolor: '#2482ab',
               color: '#ffffff',
-              fontSize: 44,
-              fontWeight: 800,
-              mb: 2.5,
+              borderRadius: '20px',
+              px: 2.5,
+              py: 0.8,
+              display: 'flex',
+              alignItems: 'center',
+              gap: 1,
             }}
           >
-            JAGONYA AYAM
-            <br />
-            BUCKET MENU
-            <br />
-            CAMPAIGN
-          </Typography>
+            <FaPlane size={14} />
+            <Typography sx={{ fontSize: 13, fontWeight: 500 }}>
+              Flight
+            </Typography>
+          </Box>
 
-          <Typography
+          <Box
             sx={{
-              color: '#ffffff',
-              fontSize: 14,
-              mb: 4,
+              color: '#222222',
+              borderRadius: '20px',
+              px: 2.5,
+              py: 0.8,
+              display: 'flex',
+              alignItems: 'center',
+              gap: 1,
             }}
           >
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Urna id ut
-            velit convallis nec sit felis. Non non sagittis aenean enim tellus
-            erat semper. Enim a eros urna aliquam, tempor, tortor.
-          </Typography>
-
-          <Button
-            variant="outlined"
-            sx={{
-              color: '#ffffff',
-              borderColor: '#ffffff',
-              borderWidth: 2,
-              borderRadius: '30px',
-              px: 5,
-              py: 1.3,
-              fontWeight: 700,
-              fontSize: 13,
-            }}
-          >
-            ORDER NOW
-          </Button>
+            <FaHotel size={14} />
+            <Typography sx={{ fontSize: 13, fontWeight: 500 }}>
+              Hotel
+            </Typography>
+          </Box>
         </Box>
 
         <Box
           sx={{
-            position: 'relative',
+            bgcolor: 'rgba(255,255,255,0.92)',
+            borderRadius: '0 24px 24px 24px',
+            p: 3,
+            boxShadow: '0 10px 30px rgba(0,0,0,0.08)',
             display: 'flex',
-            justifyContent: 'center',
-            alignItems: 'center',
+            flexWrap: 'wrap',
+            gap: 2.5,
           }}
         >
-          <img
-            src={img}
-            alt=""
-            style={{
-              width: '480px',
-              maxWidth: '100%',
+          <Box
+            sx={{
+              flex: 1,
+              minWidth: 250,
+              bgcolor: '#ffffff',
+              border: '1px solid #ececec',
+              borderRadius: '20px',
+              px: 3,
+              py: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
             }}
-          />
+          >
+            <Box>
+              <Typography sx={{ fontSize: 12, color: '#888888', mb: 0.5 }}>
+                Living From
+              </Typography>
+              <Typography sx={{ fontSize: 15, fontWeight: 600 }}>
+                Dubai
+              </Typography>
+            </Box>
+
+            <Box
+              sx={{
+                width: 34,
+                height: 34,
+                borderRadius: '50%',
+                border: '1px dashed #c8c8c8',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                color: '#777777',
+              }}
+            >
+              <FaPlane size={13} />
+            </Box>
+
+            <Box sx={{ textAlign: 'right' }}>
+              <Typography sx={{ fontSize: 12, color: '#888888', mb: 0.5 }}>
+                Going to
+              </Typography>
+              <Typography sx={{ fontSize: 15, fontWeight: 600 }}>
+                Istanbul
+              </Typography>
+            </Box>
+          </Box>
+
+          <Box
+            sx={{
+              flex: 1,
+              minWidth: 250,
+              bgcolor: '#ffffff',
+              border: '1px solid #ececec',
+              borderRadius: '20px',
+              px: 3,
+              py: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+            }}
+          >
+            <Box>
+              <Typography sx={{ fontSize: 12, color: '#888888', mb: 0.5 }}>
+                Leave
+              </Typography>
+              <Typography sx={{ fontSize: 15, fontWeight: 600 }}>
+                23 Jan, Sat
+              </Typography>
+            </Box>
+
+            <Box
+              sx={{
+                width: 34,
+                height: 34,
+                borderRadius: '50%',
+                border: '1px dashed #c8c8c8',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                color: '#777777',
+              }}
+            >
+              <FaCalendarAlt size={13} />
+            </Box>
+
+            <Box sx={{ textAlign: 'right' }}>
+              <Typography sx={{ fontSize: 12, color: '#888888', mb: 0.5 }}>
+                Return
+              </Typography>
+              <Typography sx={{ fontSize: 15, fontWeight: 600 }}>
+                14 Jan, Thu
+              </Typography>
+            </Box>
+          </Box>
         </Box>
       </Box>
     </Box>

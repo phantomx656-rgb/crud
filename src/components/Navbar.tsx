@@ -1,11 +1,10 @@
 import { Box, Typography } from '@mui/material'
-import { FaRegUser, FaShoppingBasket } from 'react-icons/fa'
 
 const Navbar = () => {
   return (
     <Box
       sx={{
-        maxWidth: 1180,
+        maxWidth: 1120,
         mx: 'auto',
         px: 3,
         py: 3,
@@ -14,87 +13,40 @@ const Navbar = () => {
         alignItems: 'center',
         flexWrap: 'wrap',
         gap: 2,
-        position: 'relative',
-        zIndex: 2,
       }}
     >
       <Typography
         sx={{
-          fontSize: 34,
-          fontWeight: 900,
-          fontStyle: 'italic',
+          fontSize: 26,
+          fontWeight: 500,
+          letterSpacing: 2,
           color: '#ffffff',
         }}
       >
-        KFC
+        TRAVELLO
       </Typography>
 
       <Box
         sx={{
           display: 'flex',
           alignItems: 'center',
-          gap: 4,
+          gap: 3.5,
           flexWrap: 'wrap',
         }}
       >
-        <Typography
-          sx={{
-            color: '#ffffff',
-            fontSize: 13,
-            fontWeight: 600,
-          }}
-        >
-          ABOUT US
+        <Typography sx={{ color: '#ffffff', fontSize: 13 }}>Home</Typography>
+        <Typography sx={{ color: '#ffffff', fontSize: 13 }}>Offers</Typography>
+        <Typography sx={{ color: '#ffffff', fontSize: 13 }}>E-book</Typography>
+        <Typography sx={{ color: '#ffffff', fontSize: 13 }}>
+          Destinations
         </Typography>
-        <Typography
-          sx={{
-            color: '#ffffff',
-            fontSize: 13,
-            fontWeight: 600,
-          }}
-        >
-          FIND US
+        <Typography sx={{ color: '#ffffff', fontSize: 13 }}>Blog</Typography>
+        <Typography sx={{ color: '#ffffff', fontSize: 13 }}>
+          Testimonial
         </Typography>
-        <Typography
-          sx={{
-            color: '#ffffff',
-            fontSize: 13,
-            fontWeight: 600,
-          }}
-        >
-          ALL CAMPAIGNS
+        <Typography sx={{ color: '#ffffff', fontSize: 13 }}>
+          Contact Us
         </Typography>
-
-        <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
-          <Box
-            sx={{
-              width: 40,
-              height: 40,
-              borderRadius: '50%',
-              bgcolor: '#ffffff',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              color: '#ef261d',
-            }}
-          >
-            <FaRegUser size={18} />
-          </Box>
-          <Box
-            sx={{
-              width: 40,
-              height: 40,
-              borderRadius: '50%',
-              bgcolor: '#ffffff',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              color: '#ef261d',
-            }}
-          >
-            <FaShoppingBasket size={18} />
-          </Box>
-        </Box>
       </Box>
     </Box>
   )

@@ -1,201 +1,173 @@
 import { Box, Typography } from '@mui/material'
-import { FaQuoteLeft } from 'react-icons/fa'
 
 const Testimonials = () => {
   return (
-    <Box sx={{ bgcolor: '#fdf3ee', pt: 14, pb: 10, px: 3 }}>
+    <Box sx={{ py: 8, px: 3 }}>
+      <Typography
+        sx={{
+          fontSize: 32,
+          fontWeight: 700,
+          textAlign: 'center',
+          color: '#222222',
+          mb: 7,
+        }}
+      >
+        What Customers Say About Us
+      </Typography>
+
       <Box
         sx={{
-          maxWidth: 960,
+          maxWidth: 1120,
           mx: 'auto',
           display: 'flex',
-          flexWrap: 'wrap',
+          alignItems: 'center',
           justifyContent: 'center',
-          alignItems: 'flex-start',
+          flexWrap: 'wrap',
           gap: 4,
         }}
       >
         <Box
           sx={{
-            width: 420,
-            maxWidth: '100%',
-            position: 'relative',
+            width: 260,
+            bgcolor: '#ffffff',
+            borderRadius: '20px',
+            p: 3,
+            textAlign: 'center',
+            boxShadow: '0 4px 16px rgba(0,0,0,0.04)',
+            opacity: 0.65,
           }}
         >
-          <Box
-            sx={{
-              position: 'absolute',
-              top: -32,
-              left: -28,
-              color: '#f7d5c8',
-              zIndex: 0,
+          <img
+            src="/images/avatar-fatima.jpg"
+            alt="Customer"
+            style={{
+              width: '58px',
+              height: '58px',
+              borderRadius: '50%',
+              objectFit: 'cover',
+              margin: '-55px auto 12px',
+              border: '3px solid #ffffff',
             }}
-          >
-            <FaQuoteLeft size={76} />
-          </Box>
-
-          <Typography
-            sx={{
-              position: 'relative',
-              zIndex: 1,
-              fontSize: 34,
-              fontWeight: 800,
-              color: '#18191f',
-              mb: 1,
-            }}
-          >
-            Real Stories from
-            <br />
-            Real Customers
+          />
+          <Typography sx={{ fontSize: 13, fontWeight: 600, mb: 1 }}>
+            Sara Wilson
           </Typography>
-
-          <Typography
-            sx={{
-              position: 'relative',
-              zIndex: 1,
-              fontSize: 14,
-              color: '#474a57',
-              mb: 4,
-            }}
-          >
-            Get inspired by these stories.
+          <Typography sx={{ fontSize: 12, color: '#666666' }}>
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
           </Typography>
-
-          <Box
-            sx={{
-              ml: 4,
-              bgcolor: '#ffffff',
-              border: '1px solid #f0e4dd',
-              borderRadius: '8px',
-              p: 3.5,
-              display: 'flex',
-              gap: 1.5,
-              alignItems: 'flex-start',
-            }}
-          >
-            <Box sx={{ color: '#9ee3ea', mt: 0.3 }}>
-              <FaQuoteLeft size={16} />
-            </Box>
-            <Box>
-              <Typography
-                sx={{
-                  fontSize: 14,
-                  color: '#2c2f36',
-                }}
-              >
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Tempor
-                pellentesque a tempus sit tempor facilisi molestie. Lacus mi
-                gravida bibendum convallis. Felis fusce mi sollicitudin vel
-                adipiscing dictum.
-              </Typography>
-              <Typography
-                sx={{
-                  fontSize: 14,
-                  fontWeight: 700,
-                  color: '#18191f',
-                  mt: 2.5,
-                }}
-              >
-                Floyd Miles
-              </Typography>
-              <Typography sx={{ fontSize: 12, color: '#888888' }}>
-                @floydmiles
-              </Typography>
-            </Box>
-          </Box>
         </Box>
 
         <Box
           sx={{
-            width: 420,
-            maxWidth: '100%',
-            display: 'flex',
-            flexDirection: 'column',
-            gap: 3.5,
-            mt: 4,
+            width: 360,
+            bgcolor: '#ffffff',
+            borderRadius: '22px',
+            p: 4,
+            textAlign: 'center',
+            boxShadow: '0 8px 28px rgba(0,0,0,0.07)',
           }}
         >
-          <Box
-            sx={{
-              bgcolor: '#ffffff',
-              border: '1px solid #f0e4dd',
-              borderRadius: '8px',
-              p: 3.5,
-              display: 'flex',
-              gap: 1.5,
-              alignItems: 'flex-start',
+          <img
+            src="/images/avatar-fatima.jpg"
+            alt="Fatima Taylor"
+            style={{
+              width: '72px',
+              height: '72px',
+              borderRadius: '50%',
+              objectFit: 'cover',
+              margin: '-68px auto 14px',
+              border: '3px solid #ffffff',
             }}
-          >
-            <Box sx={{ color: '#9ee3ea', mt: 0.3 }}>
-              <FaQuoteLeft size={16} />
-            </Box>
-            <Box>
-              <Typography
-                sx={{
-                  fontSize: 14,
-                  color: '#2c2f36',
-                }}
-              >
-                Convallis sapien vitae amet, gravida in neque. Lorem facilisis
-                iaculis varius tristique porttitor ante non.
-              </Typography>
-              <Typography
-                sx={{
-                  fontSize: 14,
-                  fontWeight: 700,
-                  color: '#18191f',
-                  mt: 2.5,
-                }}
-              >
-                Jane Cooper
-              </Typography>
-              <Typography sx={{ fontSize: 12, color: '#888888' }}>
-                @janeeec
-              </Typography>
-            </Box>
-          </Box>
-
-          <Box
-            sx={{
-              maxWidth: 350,
-              bgcolor: '#ffffff',
-              border: '1px solid #f0e4dd',
-              borderRadius: '8px',
-              p: 3.5,
-              display: 'flex',
-              gap: 1.5,
-              alignItems: 'flex-start',
-            }}
-          >
-            <Box sx={{ color: '#9ee3ea', mt: 0.3 }}>
-              <FaQuoteLeft size={16} />
-            </Box>
-            <Box>
-              <Typography
-                sx={{
-                  fontSize: 14,
-                  color: '#2c2f36',
-                }}
-              >
-                Lacus mi gravida bibendum convallis. Felis fusce mi sollicitudin
-                vel adipiscing dictum.
-              </Typography>
-              <Typography
-                sx={{
-                  fontSize: 14,
-                  fontWeight: 700,
-                  color: '#18191f',
-                  mt: 2.5,
-                }}
-              >
-                Kristin Watson
-              </Typography>
-              <Typography sx={{ fontSize: 12, color: '#888888' }}>
-                @watsonkrs
-              </Typography>
-            </Box>
-          </Box>
+          />
+          <Typography sx={{ fontSize: 14, fontWeight: 700, mb: 1.5 }}>
+            Fatima Taylor
+          </Typography>
+          <Typography sx={{ fontSize: 13, color: '#444444', lineHeight: 1.7 }}>
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+          </Typography>
         </Box>
+
+        <Box
+          sx={{
+            width: 260,
+            bgcolor: '#ffffff',
+            borderRadius: '20px',
+            p: 3,
+            textAlign: 'center',
+            boxShadow: '0 4px 16px rgba(0,0,0,0.04)',
+            opacity: 0.65,
+          }}
+        >
+          <img
+            src="/images/avatar-fatima.jpg"
+            alt="Customer"
+            style={{
+              width: '58px',
+              height: '58px',
+              borderRadius: '50%',
+              objectFit: 'cover',
+              margin: '-55px auto 12px',
+              border: '3px solid #ffffff',
+            }}
+          />
+          <Typography sx={{ fontSize: 13, fontWeight: 600, mb: 1 }}>
+            Lina Ahmed
+          </Typography>
+          <Typography sx={{ fontSize: 12, color: '#666666' }}>
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+          </Typography>
+        </Box>
+      </Box>
+
+      <Box
+        sx={{
+          display: 'flex',
+          justifyContent: 'center',
+          alignItems: 'center',
+          gap: 1,
+          mt: 4,
+        }}
+      >
+        <Box
+          sx={{
+            width: 7,
+            height: 7,
+            borderRadius: '50%',
+            bgcolor: '#222222',
+          }}
+        />
+        <Box
+          sx={{
+            width: 7,
+            height: 7,
+            borderRadius: '50%',
+            bgcolor: '#222222',
+          }}
+        />
+        <Box
+          sx={{
+            width: 22,
+            height: 7,
+            borderRadius: '4px',
+            bgcolor: '#2482ab',
+          }}
+        />
+        <Box
+          sx={{
+            width: 7,
+            height: 7,
+            borderRadius: '50%',
+            bgcolor: '#222222',
+          }}
+        />
+        <Box
+          sx={{
+            width: 7,
+            height: 7,
+            borderRadius: '50%',
+            bgcolor: '#222222',
+          }}
+        />
       </Box>
     </Box>
   )

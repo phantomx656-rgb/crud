@@ -1,19 +1,23 @@
 import { Box } from '@mui/material'
 import Hero from './components/Hero'
-import MenuStrip from './components/MenuStrip'
 import OffersSection from './components/OffersSection'
-import MobileAppBanner from './components/MobileAppBanner'
+import DiscoverSection from './components/DiscoverSection'
+import DestinationsSection from './components/DestinationsSection'
+import BlogSection from './components/BlogSection'
 import Testimonials from './components/Testimonials'
+import PromoBanner from './components/PromoBanner'
 import Footer from './components/Footer'
 
 const App = () => {
   return (
-    <Box sx={{ bgcolor: '#fdf3ee', minHeight: '100vh' }}>
+    <Box sx={{ bgcolor: '#f7f8fa', minHeight: '100vh' }}>
       <Hero />
-      <MenuStrip />
       <OffersSection />
-      <MobileAppBanner />
+      <DiscoverSection />
+      <DestinationsSection />
+      <BlogSection />
       <Testimonials />
+      <PromoBanner />
       <Footer />
     </Box>
   )
